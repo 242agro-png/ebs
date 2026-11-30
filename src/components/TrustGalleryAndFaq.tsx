@@ -89,7 +89,7 @@ const FAQ_ITEMS = [
   {
     question: 'Comment suivre mon conteneur ?',
     answer:
-      "Lors du chargement à Herblay, nous scellons le conteneur devant vous ou en vidéo et vous communiquons le numéro de scellé et de conteneur. Vous pouvez vérifier l'état de votre envoi dans la rubrique « Suivre mon colis » sur ce site et recevoir des points d'étape réguliers sur WhatsApp.",
+      "Lors du chargement à Herblay, nous scellons le conteneur devant vous ou en vidéo et vous communiquons le numéro de scellé et de conteneur sur WhatsApp, puis nous vous envoyons des points d'étape réguliers jusqu'à l'arrivée.",
   },
   {
     question: 'Livrez-vous à domicile à Pointe-Noire et Brazzaville ?',
